@@ -3,6 +3,10 @@
 
 ![Executive Operations Dashboard](Executive_Operations_Dashboard.png)
 
+## Video Demonstration
+
+[Watch the narrated Power BI dashboard demonstration on LinkedIn](https://lnkd.in/p/g7QuPcgu)
+
 ## Project Overview
 
 An end-to-end business intelligence portfolio project developed to analyze the operational and financial performance of five simulated Dunkin’ store locations.
