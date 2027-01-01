@@ -93,6 +93,42 @@ The relational data model consists of four fact tables and five dimension tables
 - Demo Store 04 presented opportunities to improve labor efficiency, bakery waste and drive-thru service time.
 - Demo Store 03 achieved the fastest average drive-thru service time.
 
+## Project Files
+
+| File | Description |
+|---|---|
+| [Power BI Report](Dunkin_Operations_Analytics_V1.pbix) | Interactive Power BI report and data model |
+| [MySQL Database](Dunkin_Operations_Database.sql) | Database structure and synthetic data |
+| [PDF Report](Dunkin_Operations_Analytics_V1.pdf) | Complete seven-page Power BI report |
+| [Portfolio Presentation](Dunkin_Operations_Analytics_Portfolio_Illustrated.pdf) | Professional illustrated project presentation |
+
+## Dataset Overview
+
+- 5 simulated store locations
+- 9 relational database tables
+- 199,326 total database records
+- 178,118 sales records
+- 20 products
+- 4 sales channels
+- Analysis period: June–November 2026
+
+## How to Run This Project
+
+1. Download or clone this GitHub repository.
+2. Install MySQL Server and Microsoft Power BI Desktop.
+3. Create a new, empty MySQL database:
+
+   ```sql
+   CREATE DATABASE dunkin_operations_demo;
+   ```
+
+4. Import the provided SQL file into the new database.
+5. Open the PBIX file in Power BI Desktop.
+6. Update the data source connection and enter your own MySQL credentials if required.
+7. Refresh the data and explore the interactive dashboards.
+
+**Note:** The SQL file contains synthetic data only. Do not import it into an existing production database. No database credentials are included.
+
 ## Project Author
 
 **Kapil Goswami**
