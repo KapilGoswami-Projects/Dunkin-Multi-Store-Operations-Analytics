@@ -51,6 +51,24 @@ This project combines my business operations experience with data analytics to d
 5. Labor & Productivity
 6. Bakery Inventory & Waste
 7. Drive-thru Performance
+ 
+## Dashboard Gallery
+
+| Executive Overview | Sales & Channel Analysis |
+|:---:|:---:|
+| [![Executive Overview](Executive_Overview.png)](Executive_Overview.png) | [![Sales & Channel Analysis](Sales_Channel_Analysis.png)](Sales_Channel_Analysis.png) |
+
+| Product Performance | Labor & Productivity |
+|:---:|:---:|
+| [![Product Performance](Product_Performance.png)](Product_Performance.png) | [![Labor & Productivity](Labor_Productivity.png)](Labor_Productivity.png) |
+
+| Bakery Inventory & Waste | Drive-thru Performance |
+|:---:|:---:|
+| [![Bakery Inventory & Waste](Bakery_Inventory_Waste.png)](Bakery_Inventory_Waste.png) | [![Drive-thru Performance](Drive_Thru_Performance.png)](Drive_Thru_Performance.png) |
+
+*Click any dashboard image to view it individually.*
+
+
 
 ## Data Architecture
 
